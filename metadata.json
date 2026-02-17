@@ -1,0 +1,7 @@
+{
+  "name": "Meraki Coffee - Salt Lake, Kolkata",
+  "description": "A luxury, boutique café website reflecting warmth, craftsmanship, and elegance with a modern, minimal aesthetic.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
